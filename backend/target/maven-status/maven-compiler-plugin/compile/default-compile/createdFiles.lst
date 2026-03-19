@@ -1,0 +1,5 @@
+com\example\controller\UploadController.class
+com\example\utils\ApkParser.class
+com\example\AndroidPrivacyBackendApplication.class
+com\example\config\FileUploadConfig.class
+com\example\controller\AiController.class

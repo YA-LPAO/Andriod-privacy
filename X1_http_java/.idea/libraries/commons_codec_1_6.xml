@@ -1,0 +1,19 @@
+<component name="libraryTable">
+  <library name="commons-codec-1.6">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/src/main/resources/lib/commons-codec-1.6.jar!/" />
+      <root url="jar://$PROJECT_DIR$/src/main/resources/lib/commons-logging-1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/src/main/resources/lib/fastjson-1.2.67.jar!/" />
+      <root url="jar://$PROJECT_DIR$/src/main/resources/lib/gson-2.3.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/src/main/resources/lib/httpclient-4.5.11.jar!/" />
+      <root url="jar://$PROJECT_DIR$/src/main/resources/lib/httpcore-4.4.11.jar!/" />
+      <root url="jar://$PROJECT_DIR$/src/main/resources/lib/Java-WebSocket-1.3.8.jar!/" />
+      <root url="jar://$PROJECT_DIR$/src/main/resources/lib/jlayer-1.0.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/src/main/resources/lib/netty-all-4.1.15.Final.jar!/" />
+      <root url="jar://$PROJECT_DIR$/src/main/resources/lib/okhttp-3.13.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/src/main/resources/lib/okio-1.15.0-20180330.135339-9.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
